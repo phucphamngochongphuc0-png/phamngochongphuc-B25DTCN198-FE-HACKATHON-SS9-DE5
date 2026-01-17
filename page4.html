@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ</title>
+    <link rel="stylesheet" href="page.css">
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <h1>THƯ VIỆN SÁCH SINH VIÊN</h1>
+            <nav>
+                <a href="page1.html">Trang chủ</a>
+                <a href="page2.html">Sách</a>
+                <a href="page3.html">Mượn sách</a>
+                <a href="page4.html">Liên hệ</a>
+             </nav>
+        </div>
+    </header>
+
+    <main>
+<section>
+    <div class="manage">
+        <img src="banner.jpg" alt="banner" class="banner-photo">
+        <h2>Hệ thống quản lí thư viện</h2>
+        <p>Tri thức - Kết nối - Phát triển</p>
+    </div>
+</section>
+
+        <section class="all">
+            <div class="introduce">
+                <h2>Giới thiệu thư viện</h2>
+                <p>Thư viện là nơi lưu trữ và cung cấp tài liệu học tập, phục vụ sinh viên và giảng viên trong nhà trường.</p>
+            </div>
+        </section>
+
+        <section class="all">
+            <div class="bookmenu">
+                <div class="list">
+                  <h2>Danh mục sách</h2>
+
+                  </div>
+                    <div class="book">
+                    <img src="first book.jpg" alt="firstbook">
+                    <h3>Lập trình web</h3>
+                    <p>Thể loại: CNTT</p>
+                </div>
+                <div class="book">
+                    <img src="second book.jpg" alt="secondbook">
+                    <h3>Cơ sở dữ liệu</h3>
+                    <p>Thể loại: CNTT</p>
+                </div>
+                <div class="book">
+                    <img src="third book.jpg" alt="thirdbook">
+                    <h3>Kỹ năng học tập</h3>
+                    <p>Thể loại: Kỹ năng</p>
+                </div>
+                <div class="book">
+                    <img src="forth book.jpg" alt="forthbook">
+                    <h3>Toán rời rạc</h3>
+                    <p>Thể loại: Toán học</p>
+                </div>
+            </div>
+            
+
+            
+        </section>
+
+        <section class="all">
+            <div class="book-manage">
+                <h2>Quản lí sách</h2>
+                <table class="table">
+                    <thead>
+                        <th>Mã sách</th>
+                        <th>Tên sách</th>
+                        <th>Tác giả</th>
+                        <th>Tình trạng</th>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>S001</td>
+                            <td>Lập trình web</td>
+                            <td>Nguyễn Văn A</td>
+                            <td>Còn</td>
+                        </tr>
+                        <tr>
+                            <td>S002</td>
+                            <td>Cơ sở dữ liệu</td>
+                            <td>Trần Thị B</td>
+                            <td>Hết</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="all">
+            <div class="rentbook">
+                <form action="#">
+                    <title>Mượn sách</title>
+
+                    <label for="fullname"></label>
+                    <input type="text" placeholder="Họ và Tên" id="fullname" name="fullname" required>
+                    <br>
+                    <label for="studentid"></label>
+                    <input type="number" placeholder="Mã sinh viên" id="studentid" name="studentid" required>
+                    <br>
+                    <label for="bookname"></label>
+                    <input type="text" placeholder="Tên sách cần mượn" id="bookname" name="bookname" required>
+                    <br>
+                    <button type="submit">Gửi yêu cầu</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p> &#169; 2026 Thư viện sinh viên</p>
+    </footer>
+</body>
+</html>
